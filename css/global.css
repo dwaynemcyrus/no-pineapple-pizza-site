@@ -346,6 +346,11 @@ summary {
     background: #fff1dd;
     border-radius: 0.75rem;
   }
+
+  .toc-overlay-nav a.is-active {
+    background: #e56d22;
+    color: #fff;
+  }
 }
 
 @media (min-width: 1024px) {

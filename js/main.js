@@ -1,14 +1,39 @@
 // Entry point for site behaviors.
 (() => {
-  const toc = document.querySelector(".toc");
-  if (!toc) return;
+  const fab = document.querySelector(".toc-fab");
+  const fabNav = document.querySelector(".toc-fab-nav");
+  const overlay = document.querySelector(".toc-overlay");
+  const overlayNav = document.querySelector(".toc-overlay-nav");
+  const overlayClose = document.querySelector(".toc-overlay-close");
+  const heroActions = document.querySelector(".hero-actions");
+  if (
+    !fab ||
+    !fabNav ||
+    !overlay ||
+    !overlayNav ||
+    !overlayClose ||
+    !heroActions
+  ) {
+    return;
+  }
 
-  const links = Array.from(toc.querySelectorAll("a"));
+  const mqMobile = window.matchMedia("(max-width: 1023px)");
+  const tocList = fabNav.querySelector("ul");
+  if (!tocList) return;
+  const tocClone = tocList.cloneNode(true);
+  overlayNav.appendChild(tocClone);
+
+  const links = Array.from(fabNav.querySelectorAll("a"));
   const targets = links
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
 
-  let allLinks = [...links];
+  let allLinks = [
+    ...links,
+    ...overlayNav.querySelectorAll("a"),
+    ...fabNav.querySelectorAll("a"),
+  ];
+
   const setActive = (id) => {
     allLinks.forEach((link) => {
       const isActive = link.getAttribute("href") === `#${id}`;
@@ -32,31 +57,6 @@
     }
   };
 
-  const fab = document.querySelector(".toc-fab");
-  const fabNav = document.querySelector(".toc-fab-nav");
-  const overlay = document.querySelector(".toc-overlay");
-  const overlayNav = document.querySelector(".toc-overlay-nav");
-  const overlayClose = document.querySelector(".toc-overlay-close");
-  if (!fab || !fabNav || !overlay || !overlayNav || !overlayClose) {
-    return;
-  }
-
-  const mqMobile = window.matchMedia("(max-width: 1023px)");
-  const tocList = toc.querySelector("ul");
-  const tocClone = tocList?.cloneNode(true);
-  if (tocClone) {
-    overlayNav.appendChild(tocClone);
-  }
-  const tocFabClone = tocList?.cloneNode(true);
-  if (tocFabClone) {
-    fabNav.appendChild(tocFabClone);
-  }
-  allLinks = [
-    ...links,
-    ...overlayNav.querySelectorAll("a"),
-    ...fabNav.querySelectorAll("a"),
-  ];
-
   const setFabVisible = (visible) => {
     fab.classList.toggle("is-visible", visible);
   };
@@ -70,8 +70,8 @@
   };
 
   const updateFloatingVisibility = () => {
-    const isBelowToc = toc.getBoundingClientRect().bottom < 0;
-    setFabVisible(isBelowToc);
+    const isBelowHeroActions = heroActions.getBoundingClientRect().bottom < 0;
+    setFabVisible(isBelowHeroActions);
     if (!mqMobile.matches) {
       setOverlayOpen(false);
     }
