@@ -120,6 +120,11 @@ p {
   color: #fff;
 }
 
+.toc-fab,
+.toc-overlay {
+  display: none;
+}
+
 .section {
   padding: 2.5rem 0;
 }
@@ -221,6 +226,105 @@ summary {
   padding: 2rem 0 3rem;
   font-size: 0.9rem;
   color: #7b4f2e;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --fab-offset: 1.5rem;
+    --fab-gap: 24px;
+    --fab-height: 48px;
+  }
+
+  .toc-fab {
+    position: fixed;
+    left: 50%;
+    bottom: 1.5rem;
+    transform: translateX(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--fab-height);
+    padding: 0 1.4rem;
+    border-radius: 999px;
+    border: none;
+    background: #e56d22;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 12px 24px rgba(45, 27, 12, 0.2);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .toc-fab.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .toc-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(34, 20, 9, 0.55);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 1rem;
+    padding-bottom: calc(
+      var(--fab-offset) + var(--fab-height) + var(--fab-gap)
+    );
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .toc-overlay.is-open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .toc-overlay-panel {
+    width: min(26rem, 100%);
+    background: #fffaf2;
+    border-radius: 1rem;
+    padding: 1rem;
+    box-shadow: 0 16px 30px rgba(45, 27, 12, 0.25);
+  }
+
+  .toc-overlay-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+  }
+
+  .toc-overlay-header p {
+    margin: 0;
+  }
+
+  .toc-overlay-close {
+    background: transparent;
+    border: 1px solid #e56d22;
+    color: #e56d22;
+    border-radius: 999px;
+    padding: 0.35rem 0.8rem;
+    font-weight: 600;
+  }
+
+  .toc-overlay-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .toc-overlay-nav a {
+    display: block;
+    padding: 0.6rem 0.9rem;
+    background: #fff1dd;
+    border-radius: 0.75rem;
+  }
 }
 
 @media (min-width: 720px) {
