@@ -251,6 +251,10 @@ summary {
   color: #7b4f2e;
 }
 
+.site-footer a {
+  text-decoration: underline;
+}
+
 @media (max-width: 1023px) {
   .toc-fab {
     position: fixed;
