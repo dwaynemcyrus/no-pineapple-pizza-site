@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# Env files
+.env
+.env.*
+
+# Misc
+*.swp
