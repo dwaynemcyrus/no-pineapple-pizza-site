@@ -132,11 +132,12 @@ p {
   margin: 0 0 1.75rem;
 }
 
-.media-placeholder {
-  aspect-ratio: 16 / 9;
+.media-image {
+  width: 100%;
+  height: auto;
   border-radius: 1rem;
-  background: linear-gradient(135deg, #ffe0b4, #ffb56b);
   border: 1px dashed #e56d22;
+  background: #fff1dd;
 }
 
 .media-card figcaption {

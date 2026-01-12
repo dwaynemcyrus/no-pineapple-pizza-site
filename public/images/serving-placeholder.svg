@@ -1,0 +1,6 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Serving placeholder">
+  <rect width="1400" height="900" fill="#FFE0B4"/>
+  <rect x="70" y="70" width="1260" height="760" rx="40" stroke="#E56D22" stroke-width="6" stroke-dasharray="16 14" fill="#FFF1DD"/>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="#8A5A2F">Serving Placeholder</text>
+  <text x="50%" y="58%" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#8A5A2F">1400 x 900</text>
+</svg>

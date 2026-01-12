@@ -1,0 +1,6 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hero placeholder">
+  <rect width="1600" height="900" fill="#FFE0B4"/>
+  <rect x="80" y="80" width="1440" height="740" rx="48" stroke="#E56D22" stroke-width="6" stroke-dasharray="18 16" fill="#FFF1DD"/>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" fill="#8A5A2F">Hero Image Placeholder</text>
+  <text x="50%" y="58%" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#8A5A2F">1600 x 900</text>
+</svg>
