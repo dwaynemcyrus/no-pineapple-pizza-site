@@ -51,6 +51,7 @@
     overlay.classList.toggle("is-open", open);
     overlay.setAttribute("aria-hidden", (!open).toString());
     fab.setAttribute("aria-expanded", open.toString());
+    document.body.classList.toggle("is-overlay-open", open);
   };
 
   const updateFabVisibility = () => {

@@ -21,6 +21,10 @@ body {
   color: #2d1b0c;
 }
 
+body.is-overlay-open {
+  overflow: hidden;
+}
+
 img {
   max-width: 100%;
   display: block;
@@ -64,6 +68,20 @@ h3 {
   margin: 0 0 0.35rem;
 }
 
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-right: 0.5rem;
+  border-radius: 999px;
+  background: #e56d22;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
 p {
   margin: 0;
 }
@@ -79,6 +97,7 @@ p {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-bottom: 1.75rem;
+  justify-content: center;
 }
 
 .button {
@@ -152,8 +171,9 @@ p {
 
 .media-card figcaption {
   margin-top: 0.5rem;
-  font-size: 0.9rem;
+  font-size: 0.7rem;
   color: #7b4f2e;
+  text-align: center;
 }
 
 .summary-grid,
@@ -223,7 +243,7 @@ summary {
 }
 
 .site-footer {
-  padding: 2rem 0 3rem;
+  padding: 2rem 0 6rem;
   font-size: 0.9rem;
   color: #7b4f2e;
 }
