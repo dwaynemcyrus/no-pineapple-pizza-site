@@ -115,6 +115,11 @@ p {
   border-radius: 999px;
 }
 
+.toc a.is-active {
+  background: #e56d22;
+  color: #fff;
+}
+
 .section {
   padding: 2.5rem 0;
 }
