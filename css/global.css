@@ -128,6 +128,23 @@ p {
   margin-bottom: 1.5rem;
 }
 
+.media-card {
+  margin: 0 0 1.75rem;
+}
+
+.media-placeholder {
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #ffe0b4, #ffb56b);
+  border: 1px dashed #e56d22;
+}
+
+.media-card figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #7b4f2e;
+}
+
 .summary-grid,
 .ingredients-grid {
   display: grid;
